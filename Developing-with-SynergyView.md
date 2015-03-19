@@ -1,10 +1,10 @@
-SynergyView uses Eclipse RCP to build an interface which allows the annotation of vidoes.  
+SynergyView uses Eclipse RCP to build an interface which allows the annotation of videos.  
 
 ## Basic Project Setup
 
 Required:
  1. [Eclipse RCP](http://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/indigor)
- 2. [The target version of eclipse]()
+ 2. [The target version of eclipse](https://github.com/synergynet/synergyview/releases/tag/v1.0.21)
 
 ## How to develop SynergyView
 
