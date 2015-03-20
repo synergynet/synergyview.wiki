@@ -4,7 +4,7 @@ SynergyView uses Eclipse RCP to build an interface which allows the annotation o
 
 Required:
  1. [Eclipse RCP](http://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/indigor)
- 2. [The target version of eclipse](https://github.com/synergynet/synergyview/releases/tag/v1.0.21)
+ 2. [The target version of eclipse](https://github.com/synergynet/synergyview/releases/download/v1.0.21/synergyview_eclipse_rcp_target.zip)
 
 ## How to develop SynergyView
 
