@@ -1,7 +1,7 @@
 ----
 ## Before running SynergyView
 
-Ensure you have [VLC](http://www.videolan.org/) installed.
+### Ensure you have [VLC](http://www.videolan.org/) installed.
 
 (Note: For versions prior to SynergyView 2 you will need [QuickTime](http://www.apple.com/quicktime/download/) installed instead.)
 
