@@ -1,9 +1,13 @@
 ----
 ## Before running SynergyView
 
-### Ensure you have [VLC](http://www.videolan.org/) installed.
+#### 1. Ensure you have [VLC](http://www.videolan.org/) installed.
 
-(Note: For versions prior to SynergyView 2 you will need [QuickTime](http://www.apple.com/quicktime/download/) installed instead.)
+(Note: For versions prior to SynergyView 2 you will need [QuickTime](http://www.apple.com/quicktime/download/) installed instead of VLC.)
+
+#### 2. Ensure you have [Java](https://java.com/en/download/) installed.
+
+(Note: If you're using 64-bit VLC please ensure you are using 64-bit Java,) 
 
 ----
 ## Structure
