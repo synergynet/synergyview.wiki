@@ -18,3 +18,7 @@ Ensure you have the target version of eclipse unzipped.  In eclipse RCP go to Wi
 ## How to run SynergyView from development mode
 
 Open synergyview.product under the synergyview-core project and select to Launch an Eclipse application.
+
+### Javadocs
+
+The Java API for this project can be found [here](http://synergynet.github.io/synergyview/javadoc/).
