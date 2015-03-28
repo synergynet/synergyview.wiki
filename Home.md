@@ -1,5 +1,6 @@
 ![SynergyView on Windows](https://github.com/synergynet/synergyview/wiki/synergyview_win_full.png)
 ![SynergyView on Mac](https://github.com/synergynet/synergyview/wiki/synergyview_mac_full.png)
+![SynergyView on Linux](https://github.com/synergynet/synergyview/wiki/synergyview_linux_full.png)
 
 # SynergyView
 
