@@ -7,7 +7,7 @@
 
 #### 2. Ensure you have [Java](https://java.com/en/download/) installed.
 
-(Note: If you're using 64-bit VLC please ensure you are using 64-bit Java,) 
+(Note: If you're using 64-bit VLC please ensure you are using 64-bit Java and the appropriate 64-bit version of eclipse for your OS.) 
 
 ----
 ## Structure
