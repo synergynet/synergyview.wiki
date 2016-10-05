@@ -17,7 +17,7 @@ To convert a video file drag the media files you wish to convert and drop them o
 ----
 ## Sound files
 
-The conversion files will turn any valid audio recordings to .wav files.
+The conversion files will turn any valid audio recordings to .wav files. (Though other audio formats will work, wav is recommended for best performance.)
 
 **For Windows (32-bit):**  [toWav.bat](https://raw.githubusercontent.com/synergynet/synergyview/master/conversion-scripts/Windows%2032-bit/toWav.bat)
 
@@ -29,7 +29,7 @@ The conversion files will turn any valid audio recordings to .wav files.
 ----
 ## Video files
 
-The conversion files will turn any valid audio recordings to .mp4 files.
+The conversion files will turn any valid videos to .mp4 files. (Though other video formats will work, mp4 is recommended for best performance.)
 
 **For Windows (32-bit):**  [toMP4.bat](https://raw.githubusercontent.com/synergynet/synergyview/master/conversion-scripts/Windows%2032-bit/toMP4.bat)
 
