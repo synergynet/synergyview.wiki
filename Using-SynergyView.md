@@ -1,12 +1,15 @@
 ----
+## Get SynergyView
+
+You can get a build of SynergyView suited to your system from [the most recent stable release](https://github.com/synergynet/synergyview/releases/tag/v2). 
+
+----
 ## Before running SynergyView
 
-#### 1. Ensure you have [VLC](http://www.videolan.org/) installed.
-
+##### 1. Ensure you have [VLC](http://www.videolan.org/) installed.
 (Note: For versions prior to SynergyView 2 you will need [QuickTime](http://www.apple.com/quicktime/download/) installed instead of VLC.)
 
-#### 2. Ensure you have [Java](https://java.com/en/download/) installed.
-
+##### 2. Ensure you have [Java](https://java.com/en/download/) installed.
 (Note: If you're using 64-bit VLC please ensure you are using 64-bit Java and the appropriate 64-bit version of eclipse for your OS.) 
 
 ----
@@ -89,6 +92,7 @@ Left click in timeline > Add subject > select subject to add > ok
  2. ctrl-alt-back arrow to go back 1 frame
  3. ctrl-alt-forward arrow to go forward 1 space
  4. ctrl-alt-2 to move to 2nd subject line etc
+(note: sometimes the videos in annotation views won't play at first, you need to move the current position line (often hidden at the start of the clip time-line) slightly, then you can return it to its previous position and play.)
 
 ----
 ## To transcribe
@@ -143,6 +147,11 @@ Note: Attributes can be hierarchical, to add sub-categories, select parent attri
 Annotation property view can be opened from the Views menu
  1. Codes (attributes) can be dragged to annotation block
  2. Edit by selecting annotation block (de-select participant line first). Select attribute, use red x to delete
+
+----
+## Separate Windows
+
+Sometimes the videos in SynergyView will open in a separate window and may be filtered in an odd way.  If this happens close and re-open SynergyView.
 
 ----
 ## Conversion
