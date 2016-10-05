@@ -1,7 +1,7 @@
 ----
 ## Get SynergyView
 
-You can get a build of SynergyView suited to your system from [the most recent stable release](https://github.com/synergynet/synergyview/releases/tag/v2). 
+You can get a build of SynergyView suited to your system from [the release page](https://github.com/synergynet/synergyview/releases). 
 
 ----
 ## Before running SynergyView
