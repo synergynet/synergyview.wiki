@@ -149,11 +149,6 @@ Annotation property view can be opened from the Views menu
  2. Edit by selecting annotation block (de-select participant line first). Select attribute, use red x to delete
 
 ----
-## Separate Windows
-
-Sometimes the videos in SynergyView will open in a separate window and may be filtered in an odd way.  If this happens close and re-open SynergyView.
-
-----
 ## Conversion
 
 If a media file won't play in SynergyView it may not be compatible.  If this is the case you can convert the media to compatible types.
